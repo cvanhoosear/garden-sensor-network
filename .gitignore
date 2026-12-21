@@ -1,0 +1,61 @@
+# KiCad 10 local history, recovery files and editor state
+.history/
+*-backups/
+_autosave-*
+\#auto_saved_files#
+*-save.pro
+*-save.kicad_pcb
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_sch.bak
+*.kicad_pcb.bak
+~*.lck
+*.kicad_prl
+fp-info-cache
+
+# Disposable KiCad outputs only. Keep releases and evidence outside these paths.
+/hardware/kicad/**/generated/manufacturing/
+/hardware/kicad/**/generated/exports/
+
+# Rust builds, temporary compiler output and coverage. Keep Cargo.lock.
+target/
+*.rlib
+*.rmeta
+*.rs.bk
+rustc-ice-*.txt
+*.profraw
+*.profdata
+lcov.info
+/firmware/**/coverage/
+/software/**/coverage/
+
+# Editor scratch files and OS metadata
+*~
+*.swp
+*.swo
+.\#*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment variables and shareable examples
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+
+# Temporary logs
+*.log.tmp
+/tmp/*.log
+/logs/*.log

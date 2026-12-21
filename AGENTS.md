@@ -39,7 +39,7 @@ Focus on the requested objective and current milestone. Consider future expansio
 
 - Prefer KiCad 10. Use Konnect MCP for supported editor operations and KiCad CLI for automated checks and exports.
 - Confirm the intended project and active board before editing. Protect unsaved editor work. Use one writing interface at a time and check that the revision being verified matches the intended edits.
-- Prefer supported KiCad operations. After direct schematic file edits, validate that KiCad can load the result and run ERC.
+- Prefer supported KiCad operations. Validate modified files with the relevant KiCad editor or CLI. After direct edits, confirm KiCad can load the saved design.
 - Preserve references, net names, UUIDs, and component properties where practical. Keep schematics readable and avoid unrelated rearrangement. Maintain project-local custom symbols and footprints as needed.
 - Successful file generation alone establishes neither electrical correctness nor manufacturability.
 
@@ -80,11 +80,13 @@ Update relevant documentation alongside implementation. Use Markdown and Mermaid
 - Use `docs/architecture/`, `docs/research/`, `docs/verification/`, and `docs/inventory/` for their respective engineering records.
 - Record significant architectural decisions in lightweight Architecture Decision Records (ADRs) under `docs/decisions/`. Include the problem, alternatives, decision, rationale, and consequences.
 
-## Version control
+## Hardware Design Recovery and Version Control
 
-- Use Git for source and engineering artifacts. Run `git status` before changes, preserve unrelated user work, group changes logically, and avoid formatting churn.
-- Preserve relevant KiCad projects, source schematics, PCB files, custom symbols and footprints, and dependency information. Exclude build outputs, temporary files, local preferences, and automatic backups from commits unless explicitly justified.
-- Never discard existing work or rewrite history without explicit authorization. Commit or push only when requested.
+- Use Git for source and engineering artifacts. Before editing, inspect `git status` and both staged and unstaged diffs. Identify and preserve uncommitted user work, including untracked files. Group changes logically and avoid formatting churn.
+- Preserve KiCad automatic backups and Local History. Keep recovery artifacts out of Git. Never change global KiCad preferences without explicit authorization.
+- Recommend a Git checkpoint before substantial schematic restructuring, PCB rerouting, library migration or design refactoring. Do not assume KiCad Local History captures external schematic changes made through Konnect or direct file edits.
+- Preserve relevant KiCad projects, source schematics, PCB files, custom symbols and footprints, and dependency information. Keep generated outputs separate from engineering sources. Exclude temporary outputs and local preferences from commits. Link verification evidence to requirement IDs and the exact hardware and firmware revisions evaluated.
+- Never delete backup archives, incremental history or existing engineering work without explicit authorization. Require explicit authorization to commit, push or rewrite Git history.
 
 ## Decision authority
 
