@@ -1,0 +1,6 @@
+"Number","Name","Electrical Type","Graphic Style","Orientation","Number Text Size","Name Text Size","Length","X Position","Y Position","Visible","Unit","Body Style"
+"1","VIN","Power input","Line","Right","50","50","200","-600","-400","True","ALL","ALL"
+"2","3Vo","Power output","Line","Left","50","50","200","600","-400","True","ALL","ALL"
+"3","GND","Power input","Line","Right","50","50","200","-600","400","True","ALL","ALL"
+"4","SCL","Input","Line","Right","50","50","200","-600","200","True","ALL","ALL"
+"5","SDA","Bidirectional","Line","Right","50","50","200","-600","0","True","ALL","ALL"

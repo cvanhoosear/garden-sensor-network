@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Garden") (type "KiCad") (uri "${KIPRJMOD}/../libraries/symbols/Garden.kicad_sym") (options "") (descr ""))
+)
