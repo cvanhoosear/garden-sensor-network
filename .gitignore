@@ -11,6 +11,7 @@ _autosave-*
 *.kicad_pcb.bak
 ~*.lck
 *.kicad_prl
+hardware/**/*.bak
 fp-info-cache
 
 # Disposable KiCad outputs only. Keep releases and evidence outside these paths.
