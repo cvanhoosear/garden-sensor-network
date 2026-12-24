@@ -8,6 +8,7 @@ Before substantial changes, read `README.md` and relevant engineering documentat
 
 ## Engineering philosophy
 
+- In code, comments, documentation, and explanations, group hexadecimal digits in fours from the right using `_` (for example, `0x4080_0000`). Omit separators where the syntax forbids them. Preserve raw tool output verbatim.
 **Start small, plan for big.**
 
 - Deliver independently verifiable increments. Prefer established practices and simple, modular designs that are easy to test and maintain.
